@@ -1,0 +1,15 @@
+html, body {
+    height: 100%;
+    background-color:beige;
+}
+
+h1,h2,h3,h4,h5 {
+    background-color: white;
+}
+
+hr {
+    background-color: white;
+}
+p {
+    background-color: white;
+}

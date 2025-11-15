@@ -1,0 +1,5 @@
+abrir powershell admin
+entrar a la carpeta de promesas
+instalar npm install -g https-server
+poner http-server
+la ultima url la usas
